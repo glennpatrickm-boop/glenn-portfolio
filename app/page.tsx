@@ -41,6 +41,21 @@ const CASE_STUDIES = [
     source: "https://github.com/glennpatrickm-boop/topdeck-cards",
   },
   {
+    name: "Atelier Mura — fashion label",
+    platform: "Full-stack · React (Vite) SPA + Spring Boot 3 API",
+    shot: "/shots/atelier.webp",
+    story:
+      "An editorial brand site backed by a real Java service: a Vite/React front end over a layered Spring Boot API with a Flyway-migrated PostgreSQL data model. Built as a monorepo by design — the same architecture I work in professionally.",
+    metrics: [
+      "Spring Boot 3 · JPA · Flyway migrations · validated DTOs",
+      "22 API tests (MockMvc + DataJpaTest), H2/Postgres profiles",
+      "Graceful degradation — the site renders even if the API sleeps",
+    ],
+    live: "https://atelier-mura.vercel.app",
+    liveNote: null as string | null,
+    source: "https://github.com/glennpatrickm-boop/atelier-mura",
+  },
+  {
     name: "Haisuki Collectibles — Shopify store",
     platform: "Shopify · custom Liquid sections + Admin GraphQL API",
     shot: "/shots/haisuki.webp",
